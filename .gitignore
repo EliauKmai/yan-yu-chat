@@ -1,0 +1,31 @@
+## Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]uild/
+[Ll]og/
+
+## Visual Studio
+.vs/
+*.user
+*.userosscache
+*.suo
+*.cache
+*.rsuser
+
+## Rider
+.idea/
+
+## NuGet
+*.nupkg
+**/packages/*
+
+## OS
+Thumbs.db
+Desktop.ini
